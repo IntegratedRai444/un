@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+google-generativeai
+pydantic
+python-multipart
+httpx
+# For future deepfake/media analysis modules:
+numpy
+opencv-python
+pillow
+torch
+librosa
+transformers
+scikit-learn
+pytest
+pytest-cov 
