@@ -6,6 +6,16 @@ from photo_analysis import analyze_photo
 
 app = FastAPI()
 
+# Zipzy: Mount modular routers if available
+try:
+    from zipzy_backend.main import router as zipzy_router
+    from zipzy_backend.db import create_all_tables as zipzy_create_tables
+    zipzy_create_tables()
+    app.include_router(zipzy_router, prefix="/zipzy", tags=["zipzy"])
+except Exception:
+    # Silently skip if zipzy module isn't present yet
+    pass
+
 # Example agent templates (extend as needed)
 AGENT_TEMPLATES = {
     'security_analyst': {
