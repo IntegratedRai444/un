@@ -13,4 +13,6 @@ librosa
 transformers
 scikit-learn
 pytest
-pytest-cov 
+pytest-cov
+sqlmodel
+sqlalchemy 
